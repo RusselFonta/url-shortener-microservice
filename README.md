@@ -229,6 +229,13 @@ The latest local test run completed with **42 tests passing and 0 failures**.
 
 ---
 
+## 🚧 Known Gaps
+
+- The production API has been deployed and its URL creation, redirection, metadata retrieval, and click tracking have been verified.
+- Further improvements to analytics, monitoring, and error reporting can be introduced in future versions.
+
+---
+
 ## 📚 What I Learned
 
 - Building RESTful APIs with Node.js and Express.
